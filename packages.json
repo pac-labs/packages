@@ -1,9 +1,9 @@
 {
   "schema": "pac-packages.v1",
-  "version": "1.0.393",
-  "pac_release_version": "1.0.393",
+  "version": "1.0.394",
+  "pac_release_version": "1.0.394",
   "component_version_policy": "component-owned",
-  "generated_at": "2026-06-05T18:52:01.350639+00:00",
+  "generated_at": "2026-11-29T00:04:35.210469+00:00",
   "repository": "https://github.com/pac-labs/packages",
   "controller_repository": "https://github.com/pac-labs/controller",
   "package_roots": [
